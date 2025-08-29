@@ -1,0 +1,109 @@
+/* Estilos generales */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Tipografía moderna y legible */
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #e0e7ff, #f4f4f9); /* Fondo con degradado sutil */
+    color: #2e2e2e; /* Color de texto más suave */
+    line-height: 1.6;
+}
+
+/* Encabezado */
+header {
+    background: #0d47a1; /* Azul más vivo */
+    color: white;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    text-align: center;
+    padding: 1.5rem 1rem; /* Más espacio vertical */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    z-index: 1000; /* <-- Agrega esta línea */
+}
+header h1 {
+    margin: 0;
+    font-weight: 700;
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+}
+
+/* Navegación */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 2rem; /* Más espacio entre enlaces */
+}
+nav a {
+    color: #bbdefb; /* Azul claro */
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding-bottom: 3px;
+    transition: color 0.3s ease;
+}
+nav a::after {
+    background-color: #bbdefb;
+    transition: width 0.3s ease;
+}
+nav a:hover {
+    color: #ffffff;
+}
+nav a:hover::after {
+    width: 100%;
+}
+
+main{
+    margin-top: 9rem;
+    padding: 4rem 10rem;
+}
+/* Tarjetas */
+.tarjeta {
+    background: white;
+    padding: 0rem 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    scroll-margin-top: 11rem;
+}
+.tarjeta:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+.tarjeta h2 {
+    color: #0d47a1;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+}
+img {
+    max-width: 400px;
+    margin: 1rem auto 0;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+img:hover {
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    font-size: 1rem;
+    letter-spacing: 0.05em;
+    box-shadow: 0 -4px 8px rgba(0,0,0,0.12);
+}
+footer a {
+    color: #bbdefb;
+    margin: 0 15px;
+    font-size: 1.4rem;
+    transition: color 0.3s ease;
+}
+footer a:hover {
+    color: #ffffff;
+}
